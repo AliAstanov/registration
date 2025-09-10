@@ -49,3 +49,6 @@ Thumbs.db
 # Docker data (agar local volume sifatida ishlatsangiz)
 # ====================
 data/
+
+# Text files (temporary/test data)
+*.txt
