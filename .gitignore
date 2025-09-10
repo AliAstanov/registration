@@ -1,0 +1,51 @@
+# ====================
+# Golang project ignores
+# ====================
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build artifacts
+*.test
+*.out
+main
+/dist/
+/bin/
+/build/
+
+# Dependencies (agar vendoring qilinmasa)
+vendor/
+
+# ====================
+# Logs & coverage
+# ====================
+*.log
+coverage.out
+
+# ====================
+# OS generated files
+# ====================
+.DS_Store
+Thumbs.db
+
+# ====================
+# IDE/editor files
+# ====================
+.idea/
+.vscode/
+*.swp
+
+# ====================
+# Env & configs
+# ====================
+.env
+*.env
+
+# ====================
+# Docker data (agar local volume sifatida ishlatsangiz)
+# ====================
+data/

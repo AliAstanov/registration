@@ -1,0 +1,3 @@
+hammasi ishlyapti. 
+1- Faqat username yozilmay qolyapti 
+2- cache ni redis bilan qilish kerak
